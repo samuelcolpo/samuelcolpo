@@ -47,6 +47,7 @@ Também estudo **Segurança da Informação**: cibersegurança, hacking ético, 
 **Áreas de estudo**
 
 <img src="https://img.shields.io/badge/Machine_Learning-0F172A?style=flat-square&logo=scikitlearn&logoColor=0EA5E9" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/Redes_Neurais-0F172A?style=flat-square" alt="Redes Neurais" />
 <img src="https://img.shields.io/badge/An%C3%A1lise_de_Dados-0F172A?style=flat-square&logo=jupyter&logoColor=0EA5E9" alt="Análise de Dados" />
 <img src="https://img.shields.io/badge/Modelagem_de_Dados-0F172A?style=flat-square&logo=postgresql&logoColor=0EA5E9" alt="Modelagem de Dados" />
 <img src="https://img.shields.io/badge/Ciberseguran%C3%A7a-0F172A?style=flat-square&logo=tryhackme&logoColor=0EA5E9" alt="Cibersegurança" />
@@ -60,6 +61,46 @@ Também estudo **Segurança da Informação**: cibersegurança, hacking ético, 
 ## 🚀 Projetos em destaque
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 [Reconhecimento de símbolos com rede neural](https://github.com/samuelcolpo/mlp-weka-simbolos)
+
+Rede neural **Multilayer Perceptron** treinada no Weka para reconhecer 12 símbolos de interface em matrizes 12×12, mesmo deslocados ou com ruído. Dataset próprio, 10 configurações testadas e **87,8% de acerto** na validação cruzada. Trabalho em equipe de IA.
+
+`Machine Learning` `Redes neurais` `Weka` `Validação cruzada`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎫 [Support Center](https://github.com/samuelcolpo/support-center-tkinter)
+
+Sistema de help desk com interface gráfica em **Python**. Clientes abrem chamados, que são atribuídos a técnicos e resolvidos por eles, com login, permissões e o ciclo do ticket acompanhado numa tabela.
+
+`Python` `Tkinter` `POO` `Herança`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚗 [URI Move](https://github.com/samuelcolpo/Uri-move)
+
+App de caronas entre estudantes da URI, em **Flutter** com API em **Laravel**, desenvolvido em equipe com Erick Spohr. Busca com mapa, preço calculado pelo trajeto, chat e notificações. Protótipo acadêmico, sem vínculo oficial com a URI.
+
+`Flutter` `Laravel` `PostgreSQL` `IHC`
+
+</td>
+<td width="50%" valign="top">
+
+### 👑 [Reinados](https://github.com/samuelcolpo/Reinados)
+
+Jogo de escolhas em **C** para o terminal, feito em parceria com Erick Spohr. Cada decisão do rei mexe com Igreja, População, Exército e Riqueza, com 97 diálogos e 8 finais diferentes.
+
+`C` `Structs` `Modularização`
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
