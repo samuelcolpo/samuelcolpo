@@ -73,11 +73,11 @@ Rede neural **Multilayer Perceptron** treinada no Weka para reconhecer 12 símbo
 </td>
 <td width="50%" valign="top">
 
-### 🎫 [Support Center](https://github.com/samuelcolpo/support-center-tkinter)
+### ⚡ [kNN e AlexNet em CUDA](https://github.com/samuelcolpo/cuda-knn-alexnet)
 
-Sistema de help desk com interface gráfica em **Python**. Clientes abrem chamados, que são atribuídos a técnicos e resolvidos por eles, com login, permissões e o ciclo do ticket acompanhado numa tabela.
+Análise de desempenho em GPUs NVIDIA, feita em equipe com Erick Spohr, Vinicius Ely e Alexandre Graffunder. O kNN ficou até **1.825× mais rápido** na GPU e a AlexNet processou até **89× mais imagens/s**. Duas GPUs diferentes no mesmo PC ficaram mais lentas, por causa do PCIe x4.
 
-`Python` `Tkinter` `POO` `Herança`
+`CUDA` `C++` `PyTorch` `GPU` `Artigo SBC`
 
 </td>
 </tr>
@@ -104,6 +104,15 @@ Jogo de escolhas em **C** para o terminal, feito em parceria com Erick Spohr. Ca
 <tr>
 <td width="50%" valign="top">
 
+### 🎫 [Support Center](https://github.com/samuelcolpo/support-center-tkinter)
+
+Sistema de help desk com interface gráfica em **Python**. Clientes abrem chamados, que são atribuídos a técnicos e resolvidos por eles, com login, permissões e o ciclo do ticket acompanhado numa tabela.
+
+`Python` `Tkinter` `POO` `Herança`
+
+</td>
+<td width="50%" valign="top">
+
 ### 🕹️ [Labirinto físico com Arduino](https://github.com/samuelcolpo/joystick-labyrinth-game)
 
 Labirinto de verdade cuja plataforma é inclinada por **dois servomotores**, controlados por botões direcionais. A dificuldade muda durante o jogo e o Arduino envia os ângulos e a velocidade em tempo real pela porta serial.
@@ -111,6 +120,8 @@ Labirinto de verdade cuja plataforma é inclinada por **dois servomotores**, con
 `C++` `Arduino` `Servomotores` `Eletrônica`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🪓 [Save the Stickman](https://github.com/samuelcolpo/save-the-stickman)
